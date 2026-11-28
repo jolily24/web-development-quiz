@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=width-device, initial-scale=1.0">
+        <meta name=""description" content="A brief summary of the web page for search engines.">
+        <link rel="icon" type=""image/x-icon" href="/favicon.ico">
+        
+        <style>
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            background: #ffffff;
+        }
+        body{
+            width: min(820px, 100%);
+            margin: 0 auto;
+            min-height: 100vh;
+            background: #fcfcfc;
+            color: #020202;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+            align-items: stretch;
+            gap: 0px;
+            padding: 28px 20px 40px;
+        }
+        header,
+        nav,
+        main,
+        aside,
+        article,
+        section,
+        footer{
+            border: 3px solid #000000;
+        }
+        nav{
+            grid-column: 1 / -1;
+        }
+        header{
+            background-color: #ffffff;
+            min-height: 92px;
+            padding: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 0px;
+            text-align: center;
+        }
+        header:first-of-type{
+            grid-column: 1;
+        }
+        header:nth-of-type(2){
+            grid-column: 2 / -1;
+        }
+        header h1,
+        header p{
+            margin: 0;
+        }
+        header ul,
+        footer ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        header ul{
+            font-weight: bold;
+        }
+        nav{
+            background-color: #ffffff;
+            height: 72px;
+            color: #020202;
+            display: grid;
+            place-items: center;
+        }
+        nav ul{
+            display: flex;
+            gap: 16px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-weight: bold;
+        }
+        main{
+            background-color: #f9f9f9;
+            color: #000000;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0px;
+            padding: 0px;
+        }
+        aside{
+            background-color: #ffffff;
+            color: #000000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0px;
+            padding: 16px;
+        }
+        aside h3,
+        aside ul{
+            margin: 0;
+        }
+        aside ul{
+            padding-left: 20px;
+        }
+        aside:last-of-type li{
+            text-decoration: underline;
+        }
+        article{
+            background-color: #ffffff;
+            color: #000000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 16px;
+            min-height: 180px;
+        }
+        section{
+            background-color: #ffffff;
+            color: #000000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 0px;
+            min-height: 180px;
+        }
+        article h3,
+        article p,
+        section h3,
+        section p,
+        section ol{
+            margin: 0;
+        }
+
+        footer{
+            background-color: #ffffff;
+            color: #000000;
+            display: grid;
+            place-items: center;
+            height: 100px;
+        }
+        @media (max-width: 700px) {
+            body {
+                grid-template-columns: 1fr;
+            }
+            header,
+            nav,
+            main,
+            article,
+            section,
+            aside,
+            footer {
+                font-size: 12px;
+            }
+            main {
+                grid-template-columns: 1fr;
+            }
+            header:first-of-type,
+            header:nth-of-type(2) {
+                grid-column: 1 / -1;
+            }
+            aside {
+                min-height: 180px;
+            }
+        }
+    </style>
+    </head>
+    
+    <body>
+        <header>
+            <ul>
+                <li>&lt;header&gt;</li>
+                <li>WDS</li>
+            </ul>
+        </header>
+        <header>
+            <h1>Web Design Studio</h1>
+            <p>A sample home page laid out in semantic regions.</p>
+        </header>
+        <nav>
+            <b>&lt;nav&gt;</b>
+            <ul>
+                <li>Home</li>
+                <li>Structure</li>
+                <li>Index</li>
+            </ul>
+        </nav>
+        <aside>
+            <b>&lt;aside&gt;</b>
+            <h3><b>Notes</b></h3>
+            <ul>
+                <li>Header on top</li>
+                <li>Main in the center</li>
+                <li>Aside on each side</li>
+            </ul>
+        </aside>
+        <main>
+            <article>
+                <b>&lt;article&gt;</b>
+                <h3>Page outline</h3>
+                <p>the center column holds the main content, divided into three equal regions</p>
+            </article>
+            <section>
+                <b>&lt;section&gt;</b>
+                <h3><b>Practice</b></h3>
+                <ol>
+                    <li>Make the header and the nav first</li>
+                    <li>Stack the article and section in main</li>
+                    <li>Place an aside on each side</li>
+                </ol>
+            </section>
+             <section>
+                <b>&lt;section&gt;</b>
+                <h3><b>Check</b></h3>
+                <p>the footer repeats the same three columns as the page body</p>
+            </section>
+        </main>
+        <aside>
+            <b>&lt;aside&gt;</b>
+            <h3><b>Open next</b></h3>
+            <ul>
+                <li><b>Structure</b></li>
+                <li><b>Index</b></li>
+                <li><b>Styled page</b></li>
+            </ul>
+        </aside>
+        <footer>
+            <ul>
+                <li><b>&lt;footer&gt;</b></li>
+                <li>Studio</li>
+            </ul>
+        </footer>
+        <footer>Web Design Studio</footer>
+        <footer>Semantic layout</footer>
+    </body>
+</html>
