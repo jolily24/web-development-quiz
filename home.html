@@ -31,7 +31,6 @@
         }
         header,
         nav,
-        main,
         aside,
         article,
         section,
@@ -77,6 +76,7 @@
             color: #020202;
             display: grid;
             place-items: center;
+            border-top-width: 0;
         }
         nav ul{
             display: flex;
@@ -86,6 +86,9 @@
             padding: 0;
             font-weight: bold;
         }
+        nav li:first-child{
+            text-decoration: underline;
+        }
         main{
             background-color: #f9f9f9;
             color: #000000;
@@ -94,6 +97,16 @@
             gap: 0px;
             padding: 0px;
         }
+        main > article,
+        main > section{
+            border-bottom-width: 0;
+            border-right-width: 0;
+            border-left-width: 0;
+        }
+        main > section:last-child{
+            border-bottom-width: 0;
+        }
+        
         aside{
             background-color: #ffffff;
             color: #000000;
@@ -103,6 +116,8 @@
             justify-content: center;
             gap: 0px;
             padding: 16px;
+            border-top-width: 0;
+            border-bottom-width: 0;
         }
         aside h3,
         aside ul{
@@ -121,9 +136,10 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 0px;
             padding: 16px;
             min-height: 180px;
+            border-top-width: 0;
         }
         section{
             background-color: #ffffff;
@@ -132,9 +148,10 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 0px;
             padding: 0px;
             min-height: 180px;
+            border-bottom-width: 0;
         }
         article h3,
         article p,
@@ -185,7 +202,7 @@
                 <li>WDS</li>
             </ul>
         </header>
-        <header>
+        <header style="border-left-width:0;">
             <h1>Web Design Studio</h1>
             <p>A sample home page laid out in semantic regions.</p>
         </header>
@@ -242,7 +259,7 @@
                 <li>Studio</li>
             </ul>
         </footer>
-        <footer>Web Design Studio</footer>
+        <footer style="border-left-width:0; border-right-width:0;">Web Design Studio</footer>
         <footer>Semantic layout</footer>
     </body>
 </html>
